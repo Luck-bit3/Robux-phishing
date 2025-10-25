@@ -1,0 +1,46 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.6.0
+2 info using node@v24.9.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/.npmrc
+5 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+6 verbose title npm install jjsploit
+7 verbose argv "install" "--global" "jjsploit"
+8 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2025-10-23T08_16_24_761Z-
+9 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2025-10-23T08_16_24_761Z-debug-0.log
+10 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+11 silly logfile done cleaning log files
+12 silly idealTree buildDeps
+13 silly fetch manifest jjsploit@*
+14 silly packumentCache full:https://registry.npmjs.org/jjsploit cache-miss
+15 http fetch GET 404 https://registry.npmjs.org/jjsploit 1037ms (cache skip)
+16 silly placeDep ROOT jjsploit@ OK for:  want: *
+17 verbose stack HttpErrorGeneral: 404 Not Found - GET https://registry.npmjs.org/jjsploit - Not found
+17 verbose stack     at /data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+17 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+17 verbose stack     at async RegistryFetcher.packument (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+17 verbose stack     at async RegistryFetcher.manifest (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+17 verbose stack     at async #fetchManifest (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1215:20)
+17 verbose stack     at async #nodeFromEdge (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1053:19)
+17 verbose stack     at async #buildDepStep (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:917:11)
+17 verbose stack     at async Arborist.buildIdealTree (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:182:7)
+17 verbose stack     at async Arborist.reify (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:126:5)
+17 verbose stack     at async Install.exec (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/commands/install.js:162:5)
+18 verbose statusCode 404
+19 verbose pkgid jjsploit@*
+20 error code E404
+21 error 404 Not Found - GET https://registry.npmjs.org/jjsploit - Not found
+22 error 404
+23 error 404  The requested resource 'jjsploit@*' could not be found or you do not have permission to access it.
+24 error 404
+25 error 404 Note that you can also install from a
+26 error 404 tarball, folder, http url, or git url.
+27 silly unfinished npm timer reify 1761207385725
+28 silly unfinished npm timer reify:loadTrees 1761207385736
+29 verbose cwd /data/data/com.termux/files/home/downloads
+30 verbose os Linux 4.14.180-perf+
+31 verbose node v24.9.0
+32 verbose npm  v11.6.0
+33 verbose exit 1
+34 verbose code 1
+35 error A complete log of this run can be found in: /data/data/com.termux/files/home/.npm/_logs/2025-10-23T08_16_24_761Z-debug-0.log

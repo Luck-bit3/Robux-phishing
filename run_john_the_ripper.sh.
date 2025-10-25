@@ -1,0 +1,39 @@
+
+g++ -std=c++11 -pthread -o generate_codes generate_codes.cpp
+if [ $? -ne 0 ]; then
+  echo "Erreur de compilation."
+  exit 1
+fi
+
+./generate_codes
+if [ $? -ne 0 ]; then
+  echo "Erreur lors de l'exécution du programme."
+  exit 1
+fi
+
+if [ -f google_play_codes.txt ]; then
+  echo "Le fichier google_play_codes.txt existe."
+else
+  echo "Erreur : le fichier google_play_codes.txt n'a pas été créé."
+  exit 1
+fi
+
+
+if [ -r google_play_codes.txt ]; then
+  echo "Le fichier google_play_codes.txt est accessible en lecture."
+else
+  echo "Erreur : le fichier google_play_codes.txt n'est pas accessible en lecture."
+  exit 1
+fi
+
+
+FILE_PATH=$(realpath google_play_codes.txt)
+
+
+john --wordlist=$FILE_PATH --format=raw-md5 --rules --fork=8
+if [ $? -ne 0 ]; then
+  echo "Erreur lors de l'exécution de JohnTheRipper."
+  exit 1
+fi
+
+echo "Traitement terminé avec succès."
